@@ -1,6 +1,6 @@
-Tactical provides a module for each conversion between two different bytecode intermedations.
+Tactical provides one module for each supported conversion between two different bytecode intermedations.
 They're all located in the [conversion](https://github.com/aki-ks/tactical/tree/master/conversion) directory.
-Each of those provides a facade class in the package that should be straightforward to use:
+Each of those provides a facade class that should be straightforward to use:
 
 - [Asm2Stack](https://github.com/aki-ks/tactical/blob/master/conversion/asm-stack/src/main/java/me/aki/tactical/conversion/Asm2Stack.java)
 - [Stack2Asm](https://github.com/aki-ks/tactical/blob/master/conversion/asm-stack/src/main/java/me/aki/tactical/conversion/Stack2Asm.java)
